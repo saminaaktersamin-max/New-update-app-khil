@@ -1,4 +1,4 @@
-{
+j{
   "name": "সমবায় সমিতি ম্যানেজমেন্ট অ্যাপ",
   "short_name": "সমিতি অ্যাপ",
   "description": "সমবায় সমিতির সদস্য, সঞ্চয়, ঋন আবেদন ও বিতরণ, ব্যাংকিং, আয়-ব্যয় এবং রিপোর্ট ম্যানেজমেন্ট অ্যাপ্লিকেশন (বাংলা ও English সাপোর্টসহ)।",
@@ -15,18 +15,6 @@
     {
       "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "./icon-512.png",
-      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
