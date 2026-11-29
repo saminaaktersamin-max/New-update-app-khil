@@ -1,5 +1,4 @@
 const CACHE_NAME = 'samity-management-app-v1.0.0';
-
 const CORE_ASSETS = [
   './',
   './index.html',
